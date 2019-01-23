@@ -1,4 +1,4 @@
-# Lab 2 - Soldering/Building
+# Lab 2 - Soldering and Reverse Engineering
 
 # By: Gracie Miller, Abby Olaleye, and Jordan Luciano
 
