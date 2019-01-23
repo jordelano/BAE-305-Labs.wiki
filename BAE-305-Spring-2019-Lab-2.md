@@ -1,5 +1,7 @@
 # Lab 2 - Soldering/Building
 # By: Gracie Miller, Abby Olaleye, and Jordan Luciano
+# Summary
+# Materials
 # Assembly
 1. attach motors to chassis
 2. attach wheels to motors
@@ -12,3 +14,4 @@
 9. stick mini bread board onto top chassis
 10. place the power supply stick and the TB6612h-bridge on the half bread board
 11. connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
+# Discssion
