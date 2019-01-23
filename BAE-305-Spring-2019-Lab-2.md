@@ -40,7 +40,8 @@ The purpose of this lab is to learn how to solder and properly assemble electric
 # Test Procedures
 * Connect Arduino to car as directed (Car Assembly 11)
 * Connect unit to computer and run code to ensure vehicle runs
-* Video of running car: 
+* Video of running car:
+
 https://github.com/jordelano/BAE-305-Labs/raw/master/car%20video.MOV
 
 # Discussion
