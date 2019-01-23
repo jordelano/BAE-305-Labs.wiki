@@ -5,7 +5,7 @@
 # Summary
 
 # Materials
-* Motors
+* 2 Motors
 * 2 Wheels
 * 2 Line followers
 * Top and bottom chassis
