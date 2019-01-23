@@ -26,6 +26,6 @@ Motors, 2 wheels, 2 line followers, top and bottom chassis, batteries, power sup
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%202.JPG)
 11. connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%203.JPG)
-
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%207.jpg)
 # Discussion
 Before beginning this lab, a good general knowledge of circuits is beneficial. Additionally, extra caution should be taken when attaching the nub caster and side struts so that the connecting latches do not break off.
