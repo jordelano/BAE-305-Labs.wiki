@@ -10,6 +10,7 @@ Motors, 2 wheels, 2 line followers, top and bottom chassis, batteries, power sup
 
 # Assembly
 1. attach motors to chassis
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%205.JPG)
 2. attach wheels to motors
 3. connect two line followers to line follower mount; place line follower mount plate over line followers to keep in place
 4. attach line follower assembly to the chassis
