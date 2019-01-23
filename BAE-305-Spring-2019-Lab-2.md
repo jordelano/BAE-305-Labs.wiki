@@ -3,7 +3,7 @@
 # By: Gracie Miller, Abby Olaleye, and Jordan Luciano
 
 # Summary
-
+The purpose of this lab is to learn how to solder and properly assemble electrical components. These are important because they serve as building blocks for future labs
 # Materials
 * 2 Motors
 * 2 Wheels
