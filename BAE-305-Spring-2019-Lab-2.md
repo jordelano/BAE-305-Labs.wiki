@@ -36,5 +36,10 @@ The purpose of this lab is to learn how to solder and properly assemble electric
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%203.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%207.jpg)
 12. solder new pin connections to the "+/-" on the power supply stick so that power can be connected from the Arduino to the bread board
+
+# Test Procedures
+*Connect Arduino to car as directed (Car Assembly 11)
+*Connect unit to computer and run code to ensure vehicle runs
+
 # Discussion
 Before beginning this lab, a good general knowledge of circuits is beneficial to have. Extra caution should be taken when attaching the nub casters and side struts so that the connecting latches do not break off when assembling the robot. Additionally, use caution when connecting pins from the various electrical components to ensure that the pins connected correctly. 
