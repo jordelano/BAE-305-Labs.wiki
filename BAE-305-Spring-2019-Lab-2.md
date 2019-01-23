@@ -40,6 +40,7 @@ The purpose of this lab is to learn how to solder and properly assemble electric
 # Test Procedures
 * Connect Arduino to car as directed (Car Assembly 11)
 * Connect unit to computer and run code to ensure vehicle runs
+![](https://github.com/jordelano/BAE-305-Labs/raw/master/car%20video.MOV)
 
 # Discussion
 Before beginning this lab, a good general knowledge of circuits is beneficial to have. Extra caution should be taken when attaching the nub casters and side struts so that the connecting latches do not break off when assembling the robot. Additionally, use caution when connecting pins from the various electrical components to ensure that the pins connected correctly. 
