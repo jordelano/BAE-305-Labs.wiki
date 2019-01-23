@@ -20,6 +20,7 @@ Motors, 2 wheels, 2 line followers, top and bottom chassis, batteries, power sup
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%204.JPG)
 7. place top chassis onto struts
 8. pull wires through top chassis
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%201.JPG)
 9. stick mini bread board onto top chassis
 10. place the power supply stick and the TB6612h-bridge on the half bread board
 11. connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
