@@ -3,7 +3,7 @@
 # By: Gracie Miller, Abby Olaleye, and Jordan Luciano
 
 # Summary
-The purpose of this lab is to learn how to solder and properly assemble electrical components. These are important because they serve as building blocks for future labs. 
+The purpose of this lab is to learn how to solder and properly assemble electrical components. These are important because they serve as building blocks for future labs. The lab consisted of practicing soldering with scrap wires, resistors and a protoboard. In addition, a robot was assembled and run on Arduino to test its functionality. 
 
 # Materials
 * 2 Motors
@@ -35,7 +35,7 @@ The purpose of this lab is to learn how to solder and properly assemble electric
 11. Connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%203.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%207.jpg)
-12. solder new pin connections to the "+/-" on the power supply stick so that power can be connected from the Arduino to the bread board
+12. Solder new pin connections to the "+/-" on the power supply stick so that power can be connected from the Arduino to the bread board
 
 # Test Procedures
 * Connect Arduino to car as directed (Car Assembly 11)
