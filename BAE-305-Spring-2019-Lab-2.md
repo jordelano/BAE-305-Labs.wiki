@@ -1,3 +1,4 @@
+# By: Gracie Miller, Abby Olaleye, and Jordan Luciano
 # Assembly
 1. attach motors to chassis
 2. attach wheels to motors
