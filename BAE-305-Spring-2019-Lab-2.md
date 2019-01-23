@@ -16,7 +16,7 @@
 * Arduino
 
 
-# Assembly
+# Car Assembly
 1. Attach motors to chassis
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%205.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%206.JPG)
