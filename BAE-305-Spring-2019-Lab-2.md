@@ -9,22 +9,22 @@ Motors, 2 wheels, 2 line followers, top and bottom chassis, batteries, power sup
 
 
 # Assembly
-1. attach motors to chassis
+1. Attach motors to chassis
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%205.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%206.JPG)
-2. attach wheels to motors
-3. connect two line followers to line follower mount; place line follower mount plate over line followers to keep in place
-4. attach line follower assembly to the chassis
-5. attach nub caster to the chassis
-6. add side struts to the bottom chassis plate
+2. Attach wheels to motors
+3. Connect two line followers to line follower mount; place line follower mount plate over line followers to keep in place
+4. Attach line follower assembly to the chassis
+5. Attach nub caster to the chassis
+6. Add side struts to the bottom chassis plate
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%204.JPG)
-7. place top chassis onto struts
-8. pull wires through top chassis
+7. Place top chassis onto struts
+8. Pull wires through top chassis
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%201.JPG)
-9. stick mini bread board onto top chassis
-10. place the power supply stick and the TB6612h-bridge on the half bread board
+9. Stick mini bread board onto top chassis
+10. Place the power supply stick and the TB6612h-bridge on the half bread board
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%202.JPG)
-11. connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
+11. Connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%203.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%207.jpg)
 # Discussion
