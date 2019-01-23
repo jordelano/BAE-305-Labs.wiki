@@ -5,6 +5,8 @@
 # Summary
 
 # Materials
+Motors, 2 wheels, 2 line followers, top and bottom chassis, batteries, power supply stick, half bread board, TB6612 h-bridge, arduino
+
 
 # Assembly
 1. attach motors to chassis
