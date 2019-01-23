@@ -13,9 +13,9 @@ Motors, 2 wheels, 2 line followers, top and bottom chassis, batteries, power sup
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%205.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%206.JPG)
 2. attach wheels to motors
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%204.JPG)
 3. connect two line followers to line follower mount; place line follower mount plate over line followers to keep in place
 4. attach line follower assembly to the chassis
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%204.JPG)
 5. attach nub caster to the chassis
 6. add side struts to the bottom chassis plate
 7. place top chassis onto struts
