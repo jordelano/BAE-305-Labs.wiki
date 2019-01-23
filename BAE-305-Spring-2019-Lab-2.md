@@ -1,3 +1,4 @@
+# Lab 2 - Soldering/Building
 # By: Gracie Miller, Abby Olaleye, and Jordan Luciano
 # Assembly
 1. attach motors to chassis
