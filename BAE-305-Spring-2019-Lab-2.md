@@ -5,7 +5,15 @@
 # Summary
 
 # Materials
-Motors, 2 wheels, 2 line followers, top and bottom chassis, batteries, power supply stick, half bread board, TB6612 h-bridge, arduino
+* Motors
+* 2 Wheels
+* 2 Line followers
+* Top and bottom chassis
+* Batteries
+* Power supply stick
+* Half bread board
+* TB6612 h-bridge
+* Arduino
 
 
 # Assembly
