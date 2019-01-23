@@ -3,7 +3,8 @@
 # By: Gracie Miller, Abby Olaleye, and Jordan Luciano
 
 # Summary
-The purpose of this lab is to learn how to solder and properly assemble electrical components. These are important because they serve as building blocks for future labs
+The purpose of this lab is to learn how to solder and properly assemble electrical components. These are important because they serve as building blocks for future labs. 
+
 # Materials
 * 2 Motors
 * 2 Wheels
@@ -14,7 +15,6 @@ The purpose of this lab is to learn how to solder and properly assemble electric
 * Half bread board
 * TB6612 h-bridge
 * Arduino
-
 
 # Car Assembly
 1. Attach motors to chassis
@@ -35,5 +35,6 @@ The purpose of this lab is to learn how to solder and properly assemble electric
 11. Connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%203.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/car%207.jpg)
+
 # Discussion
 Before beginning this lab, a good general knowledge of circuits is beneficial to have. Extra caution should be taken when attaching the nub casters and side struts so that the connecting latches do not break off when assembling the robot. Additionally, use caution when connecting pins from the various electrical components to ensure that the pins connected correctly. 
