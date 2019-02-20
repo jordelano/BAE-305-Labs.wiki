@@ -1,6 +1,6 @@
-# Lab 2 - Soldering and Reverse Engineering
+# Lab 4 - Op Amps
 
-# By: Gracie Miller, Abby Olaleye, and Jordan Luciano
+# By: Abby Olaleye and Jordan Luciano
 
 # Summary
 The purpose of this lab is to learn how to solder and properly assemble electrical components. These are important because they serve as building blocks for future labs. The lab consisted of practicing soldering with scrap wires, resistors and a protoboard. In addition, a robot was assembled and consisted of a motor, h-bridge, line sensor and an Arduino to run the robot's program. 
