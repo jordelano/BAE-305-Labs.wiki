@@ -27,10 +27,9 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/rotating%20the%20potentiometer.JPG)
 5. Construct the moderate gain inverting op amp circuit shown in schematic 2
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%202.JPG)
-4. Attach line follower assembly to the chassis
-5. Attach nub caster to the chassis
-6. Add side struts to the bottom chassis plate
-![]()
+6. Collect data as for schematic 1.
+7. Construct the high gain inverting op amp circuit shown in schematic 3
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/rotating%20the%20potentiometer.JPG)
 7. Place top chassis onto struts
 8. Pull wires through top chassis
 ![]()
