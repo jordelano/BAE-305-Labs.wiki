@@ -28,6 +28,7 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 4. Adjust the potentiometer to change the input voltage coming into the circuit and collect Vo vs. Vi data for at least 8 points on each side of the spectrum for saturation.
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/rotating%20the%20potentiometer.JPG)## 
 5. Construct the moderate gain inverting op amp circuit shown in schematic 2
+
 ## Schematic 2
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%202.JPG)
 
