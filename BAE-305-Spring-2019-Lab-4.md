@@ -17,7 +17,9 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 
 # Assembly Procedures
 1. Construct unity gain inverting op amp circuit shown in schematic 1
+## Schematic 1
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%201.JPG)
+## Circuit 1
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/circuit%20and%20power%20supply%20set%20up.JPG)
 2. Wire the power supply such that a negative potential difference occurs on one side of the proto board and a positive potential difference is sent to the other side of the proto board.
 ![](https://github.com/jordelano/BAE-305-Labs/blob/master/wiring%20for%20opposing%20voltages.jpg)
@@ -26,9 +28,11 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 4. Adjust the potentiometer to change the input voltage coming into the circuit and collect Vo vs. Vi data for at least 8 points on each side of the spectrum for saturation.
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/rotating%20the%20potentiometer.JPG)
 5. Construct the moderate gain inverting op amp circuit shown in schematic 2
+## Schematic 2
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%202.JPG)
 6. Collect data as for schematic 1.
 7. Construct the high gain inverting op amp circuit shown in schematic 3
+## Schematic 3
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%203.JPG)
 8. Collect data as for schematics 1 and 2.
 9. Observe the following:
@@ -42,6 +46,9 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit%201.JPG)
 ## Circuit 2
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit%202.JPG)
+## Circuit 3
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit%203.JPG)
+
 # Discussion
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
