@@ -46,7 +46,7 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/differential%20and%20integrating%20op%20amps.JPG)
 
 # Results
-Highlighted cells are saturation points on either side of the spectrum.
+Highlighted cells are saturation points (positive and negative) on either side of the spectrum.
 ## Circuit 1
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit%201.JPG)
 ## Circuit 2
