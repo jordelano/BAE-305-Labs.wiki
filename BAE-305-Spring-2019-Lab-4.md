@@ -35,7 +35,7 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 * Voltage follower that produces the same input and output voltages at several different DC inputs. Connect the function generator to the input and find the frequency limit for the 741 op amp.
 * Integrating op amp sing a 0.1 micro Farad capacitor and a 4.7kΩ resistor. Observe and sketch the input and output waveforms for 100Hz sine, square, and triangle waves.
 * Differentiating op amp configuration with similar tests.
-![](
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/differential%20and%20integrating%20op%20amps.JPG)
 10. Place the power supply stick and the TB6612h-bridge on the half bread board
 ![]()
 11. Connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
