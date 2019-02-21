@@ -56,9 +56,16 @@ Highlighted cells are saturation points (positive and negative) on either side o
 
 # Discussion
 **1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
+|   Circuit  | Expected Theoretical Gain | Actual Gain| 
+| ---------- | ------------------------- | ---------- |
+|   Part 1   |             -1            |   13.019V  |
+|   Part 2   |           -40.25          |   0.218V   |
+|   Part 3   |            -1500          |   0.218V   |
 
 **2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.**
 
+
 **3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
+The LM741 Op Amps appears to be symmetric in voltage. The values for frequency for the positive and negative voltage are approximately close to one.  This is true until the frequency limit (satiation point) is reached. 
 
 **4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.**
