@@ -59,8 +59,8 @@ Highlighted cells are saturation points (positive and negative) on either side o
 
 |   Circuit  | Expected Theoretical Gain | Actual Gain| 
 | ---------- | ------------------------- | ---------- |
-|   Part 1   |             -1            |   |
-|   Part 2   |           -40.25          |   |
+|   Part 1   |             -1            |   ~-0.951  |
+|   Part 2   |           -40.25          |     ~40.1  |
 |   Part 3   |            -1500          |   |
 
 **2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.**
