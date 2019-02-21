@@ -36,17 +36,9 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 * Integrating op amp sing a 0.1 micro Farad capacitor and a 4.7kΩ resistor. Observe and sketch the input and output waveforms for 100Hz sine, square, and triangle waves.
 * Differentiating op amp configuration with similar tests.
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/differential%20and%20integrating%20op%20amps.JPG)
-10. Place the power supply stick and the TB6612h-bridge on the half bread board
-![]()
-11. Connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
-![]()
-![]()
-12. Solder new pin connections to the "+/-" on the power supply stick so that power can be connected from the Arduino to the bread board
-
-# Test Procedures
-* Connect Arduino to car as directed (Car Assembly 11)
-* Connect unit to computer and run code to ensure vehicle runs
-* Video of running car:
 
 # Discussion
-Before beginning this lab, a good general knowledge of circuits is beneficial to have. Extra caution should be taken when attaching the nub casters and side struts so that the connecting latches do not break off when assembling the robot. Additionally, use caution when connecting pins from the various electrical components to ensure that the pins connected correctly. 
+1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
+2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
+3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?
+4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.
