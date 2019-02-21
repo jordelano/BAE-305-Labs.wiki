@@ -3,10 +3,10 @@
 # By: Abby Olaleye and Jordan Luciano
 
 # Summary
-The purpose of this lab is to learn how to use op amps. Operational Amplifiers (Op Amps) are used in signal conditioning, filtering or to perform mathematical operations such as add, subtract, integration and differentiation. Another important part of this lab is to practice constructing basic amplifier and signal conditioning circuits and discover performance limitations of the devices. 
+The purpose of this lab is to learn how to use op amps. Operational Amplifiers (Op Amps) are used in signal conditioning, filtering or to perform mathematical operations such as add, subtract, integration and differentiation. Another important part of this lab is to practice constructing basic amplifier and signal conditioning circuits and discover performance limitations of the devices. The LM741
 
 # Materials
-* 8 pin DIP op amp chip
+* LM741 8 pin DIP op amp chip
 * 10k potentiometer
 * Resistors: 68kΩ, 150kΩ, 8.2kΩ, 330kΩ, 270kΩ, 1kΩ, and 1.5MΩ
 * Model 1301A Power Supply - DC Power Supply
