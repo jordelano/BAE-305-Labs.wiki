@@ -3,7 +3,7 @@
 # By: Abby Olaleye and Jordan Luciano
 
 # Summary
-The purpose of this lab is to learn how to use op amps. Operational Amplifiers (Op Amps) are used in signal conditioning, filtering or to perform mathematical operations such as add, subtract, integration and differentiation. Another important part of this lab is to practice constructing basic amplifier and signal conditioning circuits and discover performance limitations of the devices. It was discovered that the LM741 could not produce an output voltage equal to its supply voltage when saturated. The upper and lower limits of an op-amp’s output voltage swing are known as positive saturation voltage and negative saturation voltage, respectively.
+The purpose of this lab is to learn how to use op amps. Operational Amplifiers (Op Amps) are used in signal conditioning, filtering or to perform mathematical operations such as add, subtract, integration and differentiation. Another important part of this lab is to practice constructing basic amplifier and signal conditioning circuits and discover performance limitations of the devices. It was discovered that the LM741 could not produce an output voltage equal to its supply voltage when saturated. These saturation points are known as positive and negative and are the upper and lower limits of an op-amp’s output voltage swing.
 
 # Materials
 * LM741 8 pin DIP op amp chip
