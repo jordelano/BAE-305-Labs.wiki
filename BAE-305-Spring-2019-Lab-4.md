@@ -26,19 +26,23 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 3. Set up two DMM to record Vo and Vi simultaneously.
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/how%20to%20read%20voltage%20in%20and%20voltage%20out.JPG)
 4. Adjust the potentiometer to change the input voltage coming into the circuit and collect Vo vs. Vi data for at least 8 points on each side of the spectrum for saturation.
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/rotating%20the%20potentiometer.JPG)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/rotating%20the%20potentiometer.JPG)## 
 5. Construct the moderate gain inverting op amp circuit shown in schematic 2
 ## Schematic 2
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%202.JPG)
+
 6. Collect data as for schematic 1.
+
 7. Construct the high gain inverting op amp circuit shown in schematic 3
 ## Schematic 3
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%203.JPG)
+
 8. Collect data as for schematics 1 and 2.
 9. Observe the following:
 * Voltage follower that produces the same input and output voltages at several different DC inputs. Connect the function generator to the input and find the frequency limit for the 741 op amp.
 * Integrating op amp sing a 0.1 micro Farad capacitor and a 4.7kΩ resistor. Observe and sketch the input and output waveforms for 100Hz sine, square, and triangle waves.
 * Differentiating op amp configuration with similar tests.
+
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/differential%20and%20integrating%20op%20amps.JPG)
 
 # Results
