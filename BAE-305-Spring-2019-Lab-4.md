@@ -39,9 +39,9 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 
 8. Collect data as for schematics 1 and 2.
 9. Observe the following:
-* Voltage follower that produces the same input and output voltages at several different DC inputs. Connect the function generator to the input and find the frequency limit for the 741 op amp.
-* Integrating op amp sing a 0.1 micro Farad capacitor and a 4.7kΩ resistor. Observe and sketch the input and output waveforms for 100Hz sine, square, and triangle waves.
-* Differentiating op amp configuration with similar tests.
+**-Voltage follower that produces the same input and output voltages at several different DC inputs. Connect the function generator to the input and find the frequency limit for the 741 op amp.
+**-Integrating op amp sing a 0.1 micro Farad capacitor and a 4.7kΩ resistor. Observe and sketch the input and output waveforms for 100Hz sine, square, and triangle waves.
+**-Differentiating op amp configuration with similar tests.
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/differential%20and%20integrating%20op%20amps.JPG)
 
