@@ -17,8 +17,8 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 
 # Assembly Procedures
 1. Construct unity gain inverting op amp circuit shown in schematic
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%201.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/circuit%20and%20power%20supply%20set%20up.JPG)
-![]()
 2. Attach wheels to motors
 3. Connect two line followers to line follower mount; place line follower mount plate over line followers to keep in place
 4. Attach line follower assembly to the chassis
