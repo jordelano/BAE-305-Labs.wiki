@@ -56,6 +56,7 @@ Highlighted cells are saturation points (positive and negative) on either side o
 
 # Discussion
 **1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
+
 |   Circuit  | Expected Theoretical Gain | Actual Gain| 
 | ---------- | ------------------------- | ---------- |
 |   Part 1   |             -1            |   13.019V  |
