@@ -57,7 +57,8 @@ Highlighted cells are saturation points (positive and negative) on either side o
 # Discussion
 **1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
 
-The expected performance of each circuit is gotten by taking then ratio of Vout to Vin. However, the actual performance of the circuits is the slope of the curve when the points are plotted on a graph. 
+The expected performance of each circuit is gotten by taking then ratio of Vout to Vin. However, the actual performance of the circuits is the slope of the curve when the points are plotted on a graph.
+ 
 |   Circuit  | Expected Theoretical Gain | Actual Gain| 
 | ---------- | ------------------------- | ---------- |
 |   Part 1   |             -1            |   ~-0.951  |
