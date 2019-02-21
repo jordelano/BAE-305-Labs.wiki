@@ -20,6 +20,7 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%201.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/circuit%20and%20power%20supply%20set%20up.JPG)
 2. Wire the power supply such that a negative potential difference occurs on one side of the proto board and a positive potential difference is sent to the other side of the proto board.
+![](https://github.com/jordelano/BAE-305-Labs/blob/master/wiring%20for%20opposing%20voltages.jpg)
 3. Connect two line followers to line follower mount; place line follower mount plate over line followers to keep in place
 4. Attach line follower assembly to the chassis
 5. Attach nub caster to the chassis
