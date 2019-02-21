@@ -37,6 +37,11 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 * Differentiating op amp configuration with similar tests.
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/differential%20and%20integrating%20op%20amps.JPG)
 
+# Results
+## Circuit 1
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit%201.JPG)
+## Circuit 2
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit%202.JPG)
 # Discussion
 1.  Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.
 2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.
