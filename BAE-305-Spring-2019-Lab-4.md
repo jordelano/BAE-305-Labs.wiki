@@ -3,7 +3,7 @@
 # By: Abby Olaleye and Jordan Luciano
 
 # Summary
-The purpose of this lab is to learn how to solder and properly assemble electrical components. These are important because they serve as building blocks for future labs. The lab consisted of practicing soldering with scrap wires, resistors and a protoboard. In addition, a robot was assembled and consisted of a motor, h-bridge, line sensor and an Arduino to run the robot's program. 
+The purpose of this lab is to learn how to use op amps to construct basic amplifier and signal conditioning circuits and to discover performance limitations of the devices.
 
 # Materials
 * 2 Motors
