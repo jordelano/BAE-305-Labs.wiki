@@ -30,10 +30,12 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 6. Collect data as for schematic 1.
 7. Construct the high gain inverting op amp circuit shown in schematic 3
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%203.JPG)
-7. Place top chassis onto struts
-8. Pull wires through top chassis
-![]()
-9. Stick mini bread board onto top chassis
+8. Collect data as for schematics 1 and 2.
+9. Observe the following:
+* Voltage follower that produces the same input and output voltages at several different DC inputs. Connect the function generator to the input and find the frequency limit for the 741 op amp.
+* Integrating op amp sing a 0.1 micro Farad capacitor and a 4.7kΩ resistor. Observe and sketch the input and output waveforms for 100Hz sine, square, and triangle waves.
+* Differentiating op amp configuration with similar tests.
+![](
 10. Place the power supply stick and the TB6612h-bridge on the half bread board
 ![]()
 11. Connect components through pins on the half bread board and Arduino as instructed by the Robot Wiring Chart
