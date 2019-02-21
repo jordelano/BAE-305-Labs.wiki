@@ -61,9 +61,9 @@ The expected performance of each circuit is gotten by taking then ratio of Vout 
  
 |   Circuit  | Expected Theoretical Gain | Actual Gain| 
 | ---------- | ------------------------- | ---------- |
-|   Part 1   |             -1            |   ~-0.951  |
-|   Part 2   |           -40.24          |     ~40.1  |
-|   Part 3   |            -1500          |   |
+|   Part 1   |             -1            |   -0.974  |
+|   Part 2   |           -40.24          |    -37.43  |
+|   Part 3   |            -1500          |  -1506.75  |
 
 **2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.**
 
