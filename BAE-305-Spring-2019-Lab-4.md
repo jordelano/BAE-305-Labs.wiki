@@ -71,3 +71,5 @@ Highlighted cells are saturation points (positive and negative) on either side o
 The LM741 Op Amps appears to be symmetric in voltage. The values for frequency for the positive and negative voltage are approximately close to one.  This is true until the frequency limit (satiation point) is reached. 
 
 **4.  Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.**
+
+Yes, the integrating and differentiating circuits perform the mathematical operations as expected. When integrating the sine waves became negative cosine waves, as expected. Additionally, the square waves integrated to triangle waves, the triangle wave into sine waves. Inversely, the differentiating circuit differentiates the sine waves into triangle waves and triangle waves into square waves
