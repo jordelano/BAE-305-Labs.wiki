@@ -21,7 +21,9 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/circuit%20and%20power%20supply%20set%20up.JPG)
 2. Wire the power supply such that a negative potential difference occurs on one side of the proto board and a positive potential difference is sent to the other side of the proto board.
 ![](https://github.com/jordelano/BAE-305-Labs/blob/master/wiring%20for%20opposing%20voltages.jpg)
-3. Construct the moderate gain inverting op amp circuit shown in schematic 2
+3. Set up two DMM to record Vo and Vi simultaneously.
+4. Adjust the potentiometer to change the input voltage coming into the circuit and collect Vo vs. Vi data for at least 8 points on each side of the spectrum for saturation.
+5. Construct the moderate gain inverting op amp circuit shown in schematic 2
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Schem%202.JPG)
 4. Attach line follower assembly to the chassis
 5. Attach nub caster to the chassis
