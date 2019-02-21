@@ -67,7 +67,7 @@ The expected performance of each circuit is gotten by taking then ratio of Vout 
 
 **2.  Comment on the limits of op amp circuits with respect to maximum constructable closed loop gain.**
 
-
+The limits of op amp circuits with respect to maximum constructable closed loop gain changed depending on the circuit. The higher the performance with respect to gain,  the higher the limit. Ideally, the limit is infinite in a closed loop but practically the limit varies depending on the circuit.
 
 **3.  Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
 
