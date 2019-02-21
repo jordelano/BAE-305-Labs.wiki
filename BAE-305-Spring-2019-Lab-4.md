@@ -10,11 +10,10 @@ The purpose of this lab is to learn how to use op amps. Operational Amplifiers (
 * 10k potentiometer
 * Resistors: 68kΩ, 150kΩ, 8.2kΩ, 330kΩ, 270kΩ, 1kΩ, and 1.5MΩ
 * Model 1301A Power Supply - DC Power Supply
-* Batteries
-* Power supply stick
-* Half bread board
-* TB6612 h-bridge
-* Arduino
+* Fluke 115 True-RMS Multimeter - Digital Multimeter
+* Black and red leads with probes
+* Black and red leads with alligator clamps and banana plugs
+* Proto board
 
 # Car Assembly
 1. Attach motors to chassis
