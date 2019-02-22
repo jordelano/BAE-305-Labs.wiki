@@ -15,7 +15,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 * resistors: 10kΩ, 220Ω
 * hook-up wires
 * Arduino coding software
-* laptop to upload code to RedBoard
+* laptop and USB cord to upload code to RedBoard
 
 # Assembly Procedures
 1. Connect Redboard to computer and run the Arduino program.
