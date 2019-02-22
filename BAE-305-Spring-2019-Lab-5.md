@@ -28,7 +28,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ## Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%202%20Actual%20Circuit.jpg)
 
-4. Open the Analog Read Serial program under: File>Examples>Basics
+4. Open the Analog Read Serial program under: File>Examples>Basics and download it to the RedBoard.
 5. Assemble a circuit including a 10kΩ potentiometer
 ## Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20Read%20Serial%20Circuit.png)
@@ -38,12 +38,12 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203%20Actual%20Circuit.jpg)
 
 6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor
-7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer
-8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers
+7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer and download the code to the RedBoard.
+8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers and download it to the RedBoard.
 ## Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20Actual%20Circuit.jpg)
 
-9. Open the Digital Read Serial program under: File>Examples>Basics
+9. Open the Digital Read Serial program under: File>Examples>Basics and download it to the RedBoard.
 10. Assemble a circuit including a button and 10kΩ resistor
 ## Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/DigitalReadSerial%20Circuit.JPG)
@@ -52,11 +52,11 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ## Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20Actual%20Circuit.jpg)
 
-11. Modify the Digital Read Serial circuit to control the state of an LED, choosing whether the state of the button switches the LED on and off or if the LED state toggles with the press and release of the button.
+11. Modify the Digital Read Serial circuit to control the state of an LED, choosing whether the state of the button switches the LED on and off or if the LED state toggles with the press and release of the button, and download it to the RedBoard.
 ## Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207%20Actual%20Circuit.jpg)
 
-12. Open Analog In Out Serial program under: File>Examples>Analog
+12. Open Analog In Out Serial program under: File>Examples>Analog and download it to the RedBoard.
 13. Construct a circuit that includes a 10kΩ potentiometer, a 220Ω resistor, and an LED for the purpose of fluctuating the LED state  from bright to dim.
 ## Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20in%20out%20Serial%20Circuit.png)
