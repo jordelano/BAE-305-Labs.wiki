@@ -84,6 +84,8 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 # Discussion
 **1. What are the major sections of the Arduino computer program and what does each section do?**
 
+
+
 **2. Provide a short description of each example program's operation.**
 ## Blink
 This example shows the simplest thing that can be done with a RedBoard to see physical output: it blinks the on-board LED.
@@ -95,6 +97,7 @@ This example shows how to monitor the state of a switch/button by establishing s
 This example shows how to read an analog input pin, map the result to a range from 0 to 255, use that result to set the pulse width modulation (PWM) of an output pin to dim or brighten an LED and print the values on the serial monitor of the RedBoard Software.
 
 **3. What logic was used for the LED button press?**
+
 In the Digital Read Serial program, to control the LED, when the button was held, the LED lit up. When the button was released, the LED turned off. The LED did not remain on when the button was let go because the code directed the LED to  only light up when the button state was "HIGH."
 
 **4. How did code modifications work?**
