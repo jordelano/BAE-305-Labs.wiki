@@ -82,8 +82,8 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
 
 # Discussion
-**1. What does the Blink Program do?
+** 1. What does the Blink Program do?
 
-**2. What are the major sections of the Arduino computer program and what does each section do?
+** 2. What are the major sections of the Arduino computer program and what does each section do?
 
-**3. Provide a short description of each example program's operation.
+** 3. Provide a short description of each example program's operation.
