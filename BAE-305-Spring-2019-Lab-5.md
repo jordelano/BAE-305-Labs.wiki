@@ -7,7 +7,7 @@ DON'T FORGET TO SOMEHOW INCLUDE CITATION FOR THE ARDUINO PIX (Hint: The Arduino 
 The purpose of this lab is to learn the basics of using microcontrollers. A microcontroller is a compact integrated circuit designed to "control" a specific operation in an embedded system. A typical microcontroller includes a processor, memory and input/output (I/O) peripherals on a single chip. One example of a microcontroller is the Arduino which is used in this lab to explore the abilities of microcontrollers.
 
 # Materials
-* Sparkfun Redboard (equivalent to Arduino)
+* Sparkfun RedBoard (equivalent to Arduino)
 * LED
 * (2) 10kΩ potentiometer
 * button
@@ -15,11 +15,11 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 * resistors: 10kΩ, 220Ω
 * hook-up wires
 * Arduino coding software
-* laptop to upload code to Redboard
+* laptop to upload code to RedBoard
 
 # Assembly Procedures
 1. Connect Redboard to computer and run the Arduino program.
-2. Open the Blink program under: File>Examples>Basics and download it to the Redboard.
+2. Open the Blink program under: File>Examples>Basics and download it to the RedBoard.
 3. Assemble a circuit including an LED and the 220Ω resistor to run the Blink program.
 ## Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Blink%20Circuit.png)
@@ -87,9 +87,18 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 **2. What are the major sections of the Arduino computer program and what does each section do?**
 
 **3. Provide a short description of each example program's operation.**
+## Blink
+This example shows the simplest thing that can be done with a RedBoard to see physical output: it blinks the on-board LED.
+## AnalogReadSerial
+This example shows how to read analog input from the physical world using a potentiometer.
+## DigitalReadSerial
+This example shows how to monitor the state of a switch/button by establishing serial communication between the RedBoard and a computer through USB.
+## AnalogInOutSerial
+This example shows how to read an analog input pin, map the result to a range from 0 to 255, use that result to set the pulse width modulation (PWM) of an output pin to dim or brighten an LED and print the values on the serial monitor of the RedBoard Software.
 
 **4. What logic was used for the LED button press?**
-In the Digital Read Serial program, to control the LED, when the button was held, the LED lit up. When the button was released, the LED turned off. The LED did not remain on when the button was let go because the code directed the LED to  only light up when the 
+In the Digital Read Serial program, to control the LED, when the button was held, the LED lit up. When the button was released, the LED turned off. The LED did not remain on when the button was let go because the code directed the LED to  only light up when the button state was "HIGH."
+
 **5. How did code modifications work?**
 
 **6.** 
