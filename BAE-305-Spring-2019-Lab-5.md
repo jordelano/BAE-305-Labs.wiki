@@ -77,7 +77,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ## Step 6
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
 ## Step 7
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207.JPG)
 ## Step 8
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
 
@@ -89,7 +89,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 **3. Provide a short description of each example program's operation.**
 
 **4. What logic was used for the LED button press?**
-
+In the Digital Read Serial program, to control the LED, when the button was held, the LED lit up. When the button was released, the LED turned off. The LED did not remain on when the button was let go because the code directed the LED to  only light up when the 
 **5. How did code modifications work?**
 
 **6.** 
