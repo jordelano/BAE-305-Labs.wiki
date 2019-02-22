@@ -20,15 +20,66 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 1. Connect Redboard to computer and run the Arduino program.
 2. Open the Blink program under: File>Examples>Basics and download it to the Redboard.
 3. Assemble a circuit including an LED and the 220Ω resistor to run the Blink program.
+## Circuit
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Blink%20Circuit.png)
 ## Schematic
-![]
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Blink%20Schematic.png)
+## Actual
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%202%20Actual%20Circuit.jpg)
+
+4. Open the Analog Read Serial program under: File>Examples>Basics
+5. Assemble a circuit including a 10kΩ potentiometer
+## Circuit
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20Read%20Serial%20Circuit.png)
+## Schematic
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20Read%20Serial%20Schematic.png)
+## Actual
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203%20Actual%20Circuit.jpg)
+
+6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor
+7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer
+8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers
+## Actual
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20Actual%20Circuit.jpg)
+
+9. Open the Digital Read Serial program under: File>Examples>Basics
+10. Assemble a circuit including a button and 10kΩ resistor
+## Circuit
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/DigitalReadSerial%20Circuit.JPG)
+## Schematic
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Digital%20Read%20Serial%20Schematic.png)
+## Actual
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20Actual%20Circuit.jpg)
+
+11. Modify the Digital Read Serial circuit to control the state of an LED, choosing whether the state of the button switches the LED on and off or if the LED state toggles with the press and release of the button.
+## Actual
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207%20Actual%20Circuit.jpg)
+
+12. Open Analog In Out Serial program under: File>Examples>Analog
+13. Construct a circuit that includes a 10kΩ potentiometer, a 220Ω resistor, and an LED for the purpose of fluctuating the LED state  from bright to dim.
+## Circuit
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20in%20out%20Serial%20Circuit.png)
+## Schematic
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20in%20out%20Serial%20Schematic.png)
+## Actual
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208%20Actual%20Circuit.jpg)
+
 # Results
-## Circuit 1
-![]
-## Circuit 2
-![]
-## Circuit 3
-![]
+## Step 3
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203.JPG)
+## Step 4
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%204.JPG)
+## Step 5 part 1
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt1.JPG)
+## Step 5 part 2
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt2.JPG)
+## Step 6
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
+## Step 7
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
+## Step 8
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
+
 # Discussion
 **1. What does the Blink Program do?
 **2. What are the major sections of the Arduino computer program and what does each section do?
