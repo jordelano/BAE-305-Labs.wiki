@@ -87,3 +87,10 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 **2. What are the major sections of the Arduino computer program and what does each section do?**
 
 **3. Provide a short description of each example program's operation.**
+
+**4. What logic was used for the LED button press?**
+
+**5. How did code modifications work?**
+
+**6.** 
+
