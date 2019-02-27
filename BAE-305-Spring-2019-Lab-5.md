@@ -87,7 +87,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 
 
 **2. Provide a short description of each example program's operation.**
-## Blink
+#### Blink
 This example shows the simplest thing that can be done with a RedBoard to see physical output: it blinks the on-board LED.
 ## AnalogReadSerial
 This example shows how to read analog input from the physical world using a potentiometer.
