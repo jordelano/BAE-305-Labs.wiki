@@ -88,7 +88,10 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 The program begins with comments that give a simple description of the program's primary functions. These are important because they make it easier to identify the program's functions later on. This is also where variable functions are set. For example, int pushButton =2;
 
 #### SetUp
-This acts as the foundation of the program because it determins what happens later on in the program, and only runs once. 
+This acts as the foundation of the program because it determines what happens later on in the program, and only runs once. For example, Serial.begin(9600); This section begins and ends with curly brackets "{}"
+
+#### Loop
+This is the section that runs forever until the program is connection is lost or the program is ended. This section is the core of the program because these is where the major actions of the program fall under. Similar to setup it must begin and end with a curly bracket "{}"
 
 
 **2. Provide a short description of each example program's operation.**
