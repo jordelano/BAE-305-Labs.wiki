@@ -84,7 +84,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 # Discussion
 **1. What are the major sections of the Arduino computer program and what does each section do?**
 
-#### Comments
+#### Declaration
 The program begins with comments that give a simple description of the program's primary functions. These are important because they make it easier to identify the program's functions later on. This is also where variable functions are set. For example, int pushButton =2;
 
 #### SetUp
