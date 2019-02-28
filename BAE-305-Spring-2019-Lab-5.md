@@ -9,13 +9,13 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 # Materials
 * Sparkfun RedBoard (equivalent to Arduino)
 * LED
-* (2) 10kΩ potentiometer
-* button
-* proto board
-* resistors: 10kΩ, 220Ω
+* Potentiometer - 1kΩ and 10kΩ
+* Button
+* Proto board
+* Resistors: 10kΩ, 220Ω
 * hook-up wires
 * Arduino coding software
-* laptop and USB cord to upload code to RedBoard
+* Laptop and USB cord to upload code to RedBoard
 
 # Assembly Procedures
 1. Connect Redboard to computer and run the Arduino program.
@@ -29,7 +29,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%202%20Actual%20Circuit.jpg)
 
 4. Open the Analog Read Serial program under: File>Examples>Basics and download it to the RedBoard.
-5. Assemble a circuit including a 10kΩ potentiometer
+5. Assemble a circuit including a 10kΩ potentiometer.
 ## Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20Read%20Serial%20Circuit.png)
 ## Schematic
@@ -37,7 +37,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ## Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203%20Actual%20Circuit.jpg)
 
-6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor
+6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor. This 
 7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer and download the code to the RedBoard.
 8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers and download it to the RedBoard.
 ## Actual
@@ -82,6 +82,8 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
 
 # Discussion
+
+
 **1. What are the major sections of the Arduino computer program and what does each section do?**
 
 #### Declaration
