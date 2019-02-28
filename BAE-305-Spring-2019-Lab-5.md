@@ -83,7 +83,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
 
 # Results
-
+The results of this lab are integrated into the assembly procedures. Primarily, the results are based on the functionality of the writtten code
 
 # Discussion
 
