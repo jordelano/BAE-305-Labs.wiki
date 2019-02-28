@@ -30,11 +30,11 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 
 4. Open the Analog Read Serial program under: File>Examples>Basics and download it to the RedBoard.
 5. Assemble a circuit including a 10kΩ potentiometer.
-## Circuit
+### Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20Read%20Serial%20Circuit.png)
-## Schematic
+### Schematic
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20Read%20Serial%20Schematic.png)
-## Actual
+### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203%20Actual%20Circuit.jpg)
 ### Code
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203.JPG)
