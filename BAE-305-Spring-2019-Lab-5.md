@@ -1,4 +1,3 @@
-DON'T FORGET TO SOMEHOW INCLUDE CITATION FOR THE ARDUINO PIX (Hint: The Arduino documentation is licensed under Creative Commons Attribution ShareAlike 3.0. With proper citations, you can include the images from the website).
 # Lab 5 - Brain
 
 # By: Abby Olaleye and Jordan Luciano
