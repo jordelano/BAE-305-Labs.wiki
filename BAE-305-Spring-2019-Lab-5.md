@@ -56,11 +56,11 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 
 9. Open the Digital Read Serial program under: File>Examples>Basics and download it to the RedBoard.
 10. Assemble a circuit including a button and 10kΩ resistor
-## Circuit
+### Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/DigitalReadSerial%20Circuit.JPG)
-## Schematic
+### Schematic
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Digital%20Read%20Serial%20Schematic.png)
-## Actual
+### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20Actual%20Circuit.jpg)
 
 11. Modify the Digital Read Serial circuit to control the state of an LED, choosing whether the state of the button switches the LED on and off or if the LED state toggles with the press and release of the button, and download it to the RedBoard.
@@ -82,7 +82,6 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ## Step 5 part 1
 ## Step 5 part 2
 ## Step 6
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
 ## Step 7
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207.JPG)
 ## Step 8
