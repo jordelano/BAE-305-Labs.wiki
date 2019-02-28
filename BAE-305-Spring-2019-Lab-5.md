@@ -39,15 +39,15 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ### Code
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203.JPG)
 
-6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor. This enables the values to be displayed as decimals rather than integers. 
+6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor. This enables the output values to be displayed as decimals rather than integers. As integers there would have been no display because the output ranges from  0-5V.  
 ### Code
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%204.JPG)
 
-7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer and download the code to the RedBoard.
+7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer and download the code to the RedBoard. 
 ### Code
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt1.JPG)
 
-8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers and download it to the RedBoard.
+8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers and download it to the RedBoard. This modification enables the two potentiometers to be simultaneously read.
 ### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20Actual%20Circuit.jpg)
 ### Code
@@ -65,7 +65,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ### Code
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
 
-11. Modify the Digital Read Serial circuit to control the state of an LED, choosing whether the state of the button switches the LED on and off or if the LED state toggles with the press and release of the button, and download it to the RedBoard.
+11. Modify the Digital Read Serial circuit to control the state of an LED, choosing whether the state of the button switches the LED on and off or if the LED state toggles with the press and release of the button, and download it to the RedBoard. This modification allowed the LED to be turned on or off with the pus of the button. This major change was the inclusion of an if-else statement which achieved the described task.
 ### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207%20Actual%20Circuit.jpg)
 ### Code
@@ -83,7 +83,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
 
 # Results
-The results of this lab are integrated into the assembly procedures. Primarily, the results are based on the functionality of the writtten code
+The results of this lab are integrated into the assembly procedures. Primarily, the results are based on the functionality of the written code. 
 
 # Discussion
 
@@ -116,5 +116,3 @@ This example shows how to read an analog input pin, map the result to a range fr
 **3. What logic was used for the LED button press?**
 
 In the Digital Read Serial program, to control the LED, when the button was held, the LED lit up. When the button was released, the LED turned off. The LED did not remain on when the button was let go because the code directed the LED to  only light up when the button state was "HIGH."
-
-**4. How did code modifications work?**
