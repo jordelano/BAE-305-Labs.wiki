@@ -86,7 +86,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 The results of this lab are integrated into the assembly procedures. Primarily, the results are based on the functionality of the written code. 
 
 # Discussion
-
+The major challenge from this lab came from trying to understand what code statement to use and when, specifically in the AnalogReadSerial example. 
 
 **1. What are the major sections of the Arduino computer program and what does each section do?**
 
@@ -102,7 +102,7 @@ This is the section that runs forever until the program is connection is lost or
 
 **2. Provide a short description of each example program's operation.**
 #### Blink
-This example shows the simplest thing that can be done with a RedBoard to see physical output: it blinks the on-board LED.
+This example shows the simplest thing that can be done with a RedBoard to see physical output: it blinks the on-board LED. 
 
 #### AnalogReadSerial
 This example shows how to read analog input from the physical world using a potentiometer.
@@ -111,7 +111,7 @@ This example shows how to read analog input from the physical world using a pote
 This example shows how to monitor the state of a switch/button by establishing serial communication between the RedBoard and a computer through USB.
 
 #### AnalogInOutSerial
-This example shows how to read an analog input pin, map the result to a range from 0 to 255, use that result to set the pulse width modulation (PWM) of an output pin to dim or brighten an LED and print the values on the serial monitor of the RedBoard Software.
+This example shows how to read an analog input pin, map the result to a range from 0 to 255, use that result to set the pulse width modulation (PWM) of an output pin to dim or brighten an LED and print the values on the serial monitor of the RedBoard Software. This example allowed for varying values to be inputs. 
 
 **3. What logic was used for the LED button press?**
 
