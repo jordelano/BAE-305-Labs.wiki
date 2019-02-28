@@ -62,30 +62,28 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Digital%20Read%20Serial%20Schematic.png)
 ### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20Actual%20Circuit.jpg)
+### Code
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
 
 11. Modify the Digital Read Serial circuit to control the state of an LED, choosing whether the state of the button switches the LED on and off or if the LED state toggles with the press and release of the button, and download it to the RedBoard.
-## Actual
+### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207%20Actual%20Circuit.jpg)
+### Code
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207.JPG)
 
 12. Open Analog In Out Serial program under: File>Examples>Analog and download it to the RedBoard.
 13. Construct a circuit that includes a 10kΩ potentiometer, a 220Ω resistor, and an LED for the purpose of fluctuating the LED state  from bright to dim.
-## Circuit
+### Circuit
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20in%20out%20Serial%20Circuit.png)
-## Schematic
+### Schematic
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20in%20out%20Serial%20Schematic.png)
-## Actual
+### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208%20Actual%20Circuit.jpg)
+### Code
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
 
 # Results
-## Step 3
-## Step 4
-## Step 5 part 1
-## Step 5 part 2
-## Step 6
-## Step 7
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%207.JPG)
-## Step 8
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%208.JPG)
+
 
 # Discussion
 
