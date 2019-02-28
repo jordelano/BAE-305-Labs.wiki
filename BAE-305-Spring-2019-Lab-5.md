@@ -86,7 +86,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 The results of this lab are integrated into the assembly procedures. Primarily, the results are based on the functionality of the written code. 
 
 # Discussion
-The major challenge from this lab came from trying to understand what code statement to use and when, specifically in the AnalogReadSerial example. 
+The major challenge from this lab came from trying to understand what code statement to use and when, specifically in the DigitalReadSerial example. Understanding, the different statements that went into setup and loop was a challenge. However, with the help of the TA (Robby) and the internet we were able figure it out.
 
 **1. What are the major sections of the Arduino computer program and what does each section do?**
 
