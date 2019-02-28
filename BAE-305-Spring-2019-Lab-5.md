@@ -27,8 +27,6 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Blink%20Schematic.png)
 ### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%202%20Actual%20Circuit.jpg)
-### Code
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203.JPG)
 
 4. Open the Analog Read Serial program under: File>Examples>Basics and download it to the RedBoard.
 5. Assemble a circuit including a 10kΩ potentiometer.
@@ -38,8 +36,13 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Analog%20Read%20Serial%20Schematic.png)
 ## Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203%20Actual%20Circuit.jpg)
+### Code
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%203.JPG)
 
-6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor. This is shown in Step 5 part 2 in the results section. This enables the values to be displayed as decimals rather than integers. 
+6. Modify the Analog Read Serial program to display volts instead of A/D counts on the Serial Monitor. This enables the values to be displayed as decimals rather than integers. 
+### Code
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%204.JPG)
+
 7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer and download the code to the RedBoard.
 8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers and download it to the RedBoard.
 ## Actual
@@ -70,7 +73,6 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 # Results
 ## Step 3
 ## Step 4
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%204.JPG)
 ## Step 5 part 1
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt1.JPG)
 ## Step 5 part 2
