@@ -44,9 +44,15 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%204.JPG)
 
 7. Change the Analog Read Serial program code to read A1 instead of A0 and move the potentiometer and download the code to the RedBoard.
+### Code
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt1.JPG)
+
 8. Change the Analog Read Serial to read A1 and A0 at the same time, including two potentiometers and download it to the RedBoard.
-## Actual
+### Actual
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20Actual%20Circuit.jpg)
+### Code
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt2.JPG)
+
 
 9. Open the Digital Read Serial program under: File>Examples>Basics and download it to the RedBoard.
 10. Assemble a circuit including a button and 10kΩ resistor
@@ -74,9 +80,7 @@ The purpose of this lab is to learn the basics of using microcontrollers. A micr
 ## Step 3
 ## Step 4
 ## Step 5 part 1
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt1.JPG)
 ## Step 5 part 2
-![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%205%20pt2.JPG)
 ## Step 6
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Step%206%20code.JPG)
 ## Step 7
