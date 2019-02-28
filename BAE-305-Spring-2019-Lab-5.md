@@ -116,3 +116,6 @@ This example shows how to read an analog input pin, map the result to a range fr
 **3. What logic was used for the LED button press?**
 
 In the Digital Read Serial program, to control the LED, when the button was held, the LED lit up. When the button was released, the LED turned off. The LED did not remain on when the button was let go because the code directed the LED to  only light up when the button state was "HIGH."
+
+# Reference 
+* https://www.arduino.cc/en/Tutorial/BuiltInExamples 
