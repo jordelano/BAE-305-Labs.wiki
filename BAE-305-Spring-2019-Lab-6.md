@@ -1,4 +1,4 @@
-# Lab 3 - Simple Robot Sensing and Movement
+# Lab 6 - Simple Robot Sensing and Movement
 
 # By: Jordan Luciano and Abby Olaleye
 
@@ -11,11 +11,14 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
 * Arduino coding software
 * Laptop and USB cord to upload code to RedBoard
 
+# Test Equipment
+* 
+
 # Assembly Procedures
 ### Part I
 
-1. Connect the RedBoard to the computer, then run the Arduino program
-2. A
+1. Connect the RedBoard of the robot to the computer, then run the Arduino program
+2. With the line sensor on the black table surface measure and record the volt
 
 #### IV
 
