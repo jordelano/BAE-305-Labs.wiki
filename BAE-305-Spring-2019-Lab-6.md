@@ -29,4 +29,8 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
 #### XIII
 
 # Discussion
+The major difficulty with this lab occurred in the last part of the lab. The problem was not realizing that there was a delay in the code. As a result whenever the robot went over the black tape it did not stop as expected even though the code was accurate. However, with help of the TA (Robbie) we were able to detect the problem and the process worked as expected. Aside from this another primary problem was figuring out what pins should be set to HIGH or LOW to turn the robot. This was resolved by trying random possible combinations. Lastly, when set to the same speeds in the code the wheels turned at different speeds, this was resolved by setting the wheels to different speeds to counteract the manufacturing issues. 
+
+Overall, this lab was a good learning experience. 
+
 What is the minimum output for the robot to move forward?
