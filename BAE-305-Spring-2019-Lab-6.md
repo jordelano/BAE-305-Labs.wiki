@@ -15,20 +15,23 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
 * Fluke 115 True-RMS Multimeter - Digital Multimeter
 
 # Assembly Procedures
-### Part I
+**Part I**
 
 1. Connect the RedBoard of the robot to the computer, then run the Arduino program
 2. With the line sensor on the black table surface measure and record the voltage signal produced using the multimeter. Measure line sensor with as it is (ambient light) , over a flashlight and when it is completely covered
 3. Place the robot on the ground and measure the voltage signal produced when over the black electrical tape and the white tiles, for both of the line followers
-4. With the measured voltages create a program that reads both sensors and displays values in separate columns on the serial monitor. Let the program display an "X" when the sensor is over the tape and an "O" over the tiles.
+
+**IV** With the measured voltages create a program that reads both sensors and displays values in separate columns on the serial monitor. Let the program display an "X" when the sensor is over the tape and an "O" over the tiles.
 
 **What is your cutoff value to distinguish between tape and no tape?**
 
-#### IV
+
 
 ### Part 2
+Using Arduino program to control the movement of the robot
 
 #### VI
+
 
 #### IX
 					
