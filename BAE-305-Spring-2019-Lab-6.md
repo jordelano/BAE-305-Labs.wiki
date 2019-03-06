@@ -11,13 +11,11 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
 * Arduino coding software
 * Laptop and USB cord to upload code to RedBoard
 
-
-
- 
 # Assembly Procedures
 ### Part I
 
-1. Connect the 
+1. Connect the RedBoard to the computer, then run the Arduino program
+2. A
 
 #### IV
 
