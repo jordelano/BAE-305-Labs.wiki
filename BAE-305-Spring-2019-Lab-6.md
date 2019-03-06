@@ -6,9 +6,10 @@
 The purpose of this lab is to familiarize ourselves with writing code in Arduino. This was done by using the previously built robot from lab 2, with the already established connections. The written code controls different functions of the robot such as the speed and direction of the robot. The first part focuses on learning the functions of the line sensors. This was achieved by making the line sensor detect the difference between black tape and white tiles. The second part determined the movement of the robot. With the written code we were able to control how fast, how far and the turning of the robot. Additionally, the code was able to detect the black tape and stop the robot. 
 
 # Materials
-* 
-*
-*
+* Sparkfun Car Robot (with RedBoard set up, equivalent to Arduino)
+* Black electrical tape in a line on cream tile floor
+* Arduino coding software
+* Laptop and USB cord to upload code to RedBoard
 
 
 
