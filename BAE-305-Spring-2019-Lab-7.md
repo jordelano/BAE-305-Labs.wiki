@@ -1,3 +1,26 @@
+# Lab 7 - Sensors and Feedback Control
+
+# By: Abby Olaleye and Jordan Luciano
+
+# Summary
+The purpose of this lab is to learn how to use light sensors to follow a path marked out with black electrical tape on a cream colored tile surface through coding in Arduino. This can be done by using a threshold for the line follower to differentiate between the black tape and the tile. The goal of this technique is to have the car centered on the tape with one line follower on each side. The car should also be programmed to turn around at the end of the U-shaped tape course and follow the line back to its starting position, three times through.
+
+# Materials
+* Sparkfun Car Robot (with RedBoard set up, equivalent to Arduino)
+* Black electrical tape in the shape of a U on cream tile floor
+* Arduino coding software
+* Laptop and USB cord to upload code to RedBoard
+
+# Assembly Procedures
+1. Connect Redboard to computer and run the Arduino program.
+2. Troubleshoot code to achieve desired characteristics by running the program variations to check:
+    * efficiency for speeds of tires in turning the car
+    * line follower voltage threshold accuracy for detecting the tape
+    * pin values for making the car turn 180 degrees
+
+# Results
+The results are based on the functionality of the written code. Below are action shots of the robot car, a video link of the final product, and the code that produced desired functionality.
+
     const int PWMA = 5;
     const int PWMB = 6;
     const int STBY = 3;
@@ -60,3 +83,6 @@
         else {
           digitalWrite(STBY, HIGH);
       }}
+
+# Discussion
+The major challenge from this lab came from trying to understand what code statement to use and when, specifically in the DigitalReadSerial example. Understanding, the different statements that went into setup and loop was a challenge. However, with the help of the TA (Robby) and the internet we were able figure it out.
