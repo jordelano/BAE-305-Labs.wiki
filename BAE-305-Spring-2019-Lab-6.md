@@ -33,4 +33,4 @@ The major difficulty with this lab occurred in the last part of the lab. The pro
 
 Overall, this lab was a good learning experience. 
 
-What is the minimum output for the robot to move forward?
+**What is the minimum output for the robot to move forward?**
