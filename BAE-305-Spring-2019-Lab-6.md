@@ -30,18 +30,19 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
 ### Part 2
 Using Arduino program to control the movement of the robot
 
-#### VI
+**VI** Write code on the Arduino to control both robot motors, and move the robot at three different speeds (slow, medium, fast)
 
+**What is the minimum output for the robot to move forward?**
 
-#### IX
+**IX** Write code to move the robot left, right and reverse, by making the robot go in a square
 					
-#### XI
+**XI** Write code to make the robot travel 10 feet forward, then reverse 10 feet
 
-#### XIII
+**XII** Write code to make the robot detect black electrical tape and stop after at least 5 feet of travel
 
 # Discussion
 The major difficulty with this lab occurred in the last part of the lab. The problem was not realizing that there was a delay in the code. As a result whenever the robot went over the black tape it did not stop as expected even though the code was accurate. However, with help of the TA (Robbie) we were able to detect the problem and the process worked as expected. Aside from this another primary problem was figuring out what pins should be set to HIGH or LOW to turn the robot. This was resolved by trying random possible combinations. Lastly, when set to the same speeds in the code the wheels turned at different speeds, this was resolved by setting the wheels to different speeds to counteract the manufacturing issues. 
 
 Overall, this lab was a good learning experience. 
 
-**What is the minimum output for the robot to move forward?**
+
