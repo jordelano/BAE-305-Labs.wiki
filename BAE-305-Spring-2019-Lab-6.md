@@ -12,13 +12,13 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
 * Laptop and USB cord to upload code to RedBoard
 
 # Test Equipment
-* 
+* Fluke 115 True-RMS Multimeter - Digital Multimeter
 
 # Assembly Procedures
 ### Part I
 
 1. Connect the RedBoard of the robot to the computer, then run the Arduino program
-2. With the line sensor on the black table surface measure and record the volt
+2. With the line sensor on the black table surface measure and record the voltage signal produced using the multimeter. Measure line sensor with as it is (ambient light) , over a flashlight and when it is completely covered. 
 
 #### IV
 
