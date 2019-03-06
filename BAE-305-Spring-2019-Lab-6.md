@@ -16,6 +16,9 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
  
 # Assembly Procedures
 ### Part I
+
+1. Connect the 
+
 #### IV
 
 ### Part 2
