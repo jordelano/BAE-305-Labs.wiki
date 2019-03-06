@@ -1,22 +1,31 @@
-# Lab 3 - Circuit Analysis - KVL, KCL, Simulation
+# Lab 3 - Simple Robot Sensing and Movement
 
 # By: Jordan Luciano and Abby Olaleye
 
 # Summary
-Get familiar with the inner-workings of PartSim, an online circuit simulator. Ideally simulate voltages and currents modelling a real circuit and compare them to the physical circuit built on a breadboard. Utilize TinknerCAD to simulate a blinking function with a digital model of an Arduino.
+The purpose of this lab is to familiarize ourselves with writing code in Arduino. This was done by using the previously built robot from lab 2, with the already established connections. The written code controls different functions of the robot such as the speed and direction of the robot. The first part focuses on learning the functions of the line sensors. This was achieved by making the line sensor detect the difference between black tape and white tiles. The second part determined the movement of the robot. With the written code we were able to control how fast, how far and the turning of the robot. Additionally, the code was able to detect the black tape and stop the robot. 
 
 # Materials
+* 
+*
+*
 
-### Voltage Source:
-* V1=20V
 
-### Components:
-* Black and red leads with alligator clamps and banana plugs
-* Black and red leads with probes
-* Proto board
+
  
 # Assembly Procedures
+### Part I
+#### IV
 
+### Part 2
+
+#### VI
+
+#### IX
 					
+#### XI
+
+#### XIII
 
 # Discussion
+What is the minimum output for the robot to move forward?
