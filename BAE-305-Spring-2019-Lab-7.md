@@ -20,7 +20,15 @@ The purpose of this lab is to learn how to use light sensors to follow a path ma
 
 # Results
 The results are based on the functionality of the written code. Below are action shots of the robot car, a video link of the final product, and the code that produced desired functionality.
-
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8877.jpg)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8878.jpg)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8879.jpg)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8880.jpg)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8881.jpg)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8882.jpg)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8883.jpg)
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8884.jpg)
+video: https://drive.google.com/drive/u/0/folders/1AFQUY6VGhZ-8LAQFreTvfqrj3Uwxr1Lr
     const int PWMA = 5;
     const int PWMB = 6;
     const int STBY = 3;
