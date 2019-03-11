@@ -25,7 +25,7 @@ The purpose of this lab is to familiarize ourselves with writing code in Arduino
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Code%20Part%20I%20Print%20Sensor%20Value.JPG)
 
 **What is your cutoff value to distinguish between tape and no tape?**
-0.6 V
+The cutoff value to distinguish between tape and no tape is 0.6 V, the voltage signal with no tape
 
 
 ### Part 2
