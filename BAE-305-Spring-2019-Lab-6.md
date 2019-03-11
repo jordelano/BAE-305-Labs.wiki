@@ -34,6 +34,7 @@ Using Arduino program to control the movement of the robot
 **VI** Write code on the Arduino to control both robot motors, and move the robot at three different speeds (slow, medium, fast)
 
 **What is the minimum output for the robot to move forward?**
+The minimum output the move our robot forward was 
 
 **IX** Write code to move the robot left, right and reverse, by making the robot go in a square
 
