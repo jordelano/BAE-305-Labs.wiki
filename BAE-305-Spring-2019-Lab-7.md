@@ -20,15 +20,27 @@ The purpose of this lab is to learn how to use light sensors to follow a path ma
 
 # Results
 The results are based on the functionality of the written code. Below are action shots of the robot car, a video link of the final product, and the code that produced desired functionality.
+
+## I. Using the data gathered in your previous sensors lab using the line sensor, write a program that will allow the Redbot to follow a black line.
+
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8877.jpg)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8878.jpg)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8879.jpg)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8880.jpg)
+
+## II. Write code to detect the end of the line.
+
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8881.jpg)
+
+## III. Write code to make the Redbot travel to the end of the line turn around and return to its starting location.
+
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8882.jpg)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8883.jpg)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8884.jpg)
-video: https://drive.google.com/drive/u/0/folders/1AFQUY6VGhZ-8LAQFreTvfqrj3Uwxr1Lr
+
+## Video: https://drive.google.com/drive/u/0/folders/1AFQUY6VGhZ-8LAQFreTvfqrj3Uwxr1Lr
+
+## Final Code
     
     const int PWMA = 5;
     const int PWMB = 6;
@@ -94,8 +106,8 @@ video: https://drive.google.com/drive/u/0/folders/1AFQUY6VGhZ-8LAQFreTvfqrj3Uwxr
       }}
 
 # Discussion
-The major challenge from this lab came from choosing what code statement to use and when. However, with experience from Lab 6 and Lab 5, the desired results were not too difficult to produce.
+The major challenge from this lab came from choosing what code statement to use and when. However, with experience from Lab 6, the desired results were not too difficult to produce.
  
-The previous labs lent the ability to code the Arduino so that the motors on the car would turn the wheels and turn the car different directions with speed alterations, and to code the line followers so that they would recognize the difference between the black tape and white tile with voltage changes detected by the line follower sensors.
+The previous lab lent the ability to code the Arduino so that the motors on the car would turn the wheels and turn the car different directions with speed alterations, and to code the line followers so that they would recognize the difference between the black tape and white tile with voltage changes detected by the line follower sensors.
  
 From there, trial and error with correction of turning radius due to wheel speed, and voltage range for the line followers to respond with that turning correction in order to follow the black tape is what took up the majority of the lab time.
