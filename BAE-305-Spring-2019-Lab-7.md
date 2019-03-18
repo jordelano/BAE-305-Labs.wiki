@@ -38,10 +38,9 @@ The results are based on the functionality of the written code. Below are action
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8883.jpg)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/IMG_8884.jpg)
 
-## Video: https://drive.google.com/drive/u/0/folders/1AFQUY6VGhZ-8LAQFreTvfqrj3Uwxr1Lr
+## Video: https://drive.google.com/file/d/1MwN8Zf0mYG6GlaTGerxAShb1FXgG0fKy/view?usp=sharing
 
 ## Final Code
-    
     const int PWMA = 5;
     const int PWMB = 6;
     const int STBY = 3;
