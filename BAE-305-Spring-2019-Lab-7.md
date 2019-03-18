@@ -3,7 +3,7 @@
 # By: Abby Olaleye and Jordan Luciano
 
 # Summary
-The purpose of this lab is to learn how to use light sensors to follow a path marked out with black electrical tape on a cream colored tile surface through coding in Arduino. This can be done by using a threshold for the line follower to differentiate between the black tape and the tile. The goal of this technique is to have the car centered on the tape with one line follower on each side. The car should also be programmed to turn around at the end of the U-shaped tape course and follow the line back to its starting position, three times through.
+The purpose of this lab is to learn how to use light sensors to follow a path marked out with black electrical tape on a cream colored tile surface through coding in Arduino. "The sensors work by detecting reflected light coming from its own infrared LED. By measuring the amount of reflected infrared light, it can detect transitions from light to dark (lines) or even objects directly in front of it" (Skye, 2013). This can be done by using a threshold for the line follower to differentiate between the black tape and the tile. The goal of this technique is to have the car centered on the tape with one line follower on each side. The car should also be programmed to turn around at the end of the U-shaped tape course and follow the line back to its starting position, three times through.
 
 # Materials
 * Sparkfun Car Robot (with RedBoard set up, equivalent to Arduino)
@@ -111,3 +111,6 @@ The major challenge from this lab came from choosing what code statement to use 
 The previous lab lent the ability to code the Arduino so that the motors on the car would turn the wheels and turn the car different directions with speed alterations, and to code the line followers so that they would recognize the difference between the black tape and white tile with voltage changes detected by the line follower sensors.
  
 From there, trial and error with correction of turning radius due to wheel speed, and voltage range for the line followers to respond with that turning correction in order to follow the black tape is what took up the majority of the lab time.
+
+# References
+Skye. “SparkFun RedBot Sensor - Line Follower.” SEN-11769 - SparkFun Electronics, 8 Aug. 2013, n www.sparkfun.com/products/11769.
