@@ -94,4 +94,8 @@ video: https://drive.google.com/drive/u/0/folders/1AFQUY6VGhZ-8LAQFreTvfqrj3Uwxr
       }}
 
 # Discussion
-The major challenge from this lab came from trying to understand what code statement to use and when, specifically in the DigitalReadSerial example. Understanding, the different statements that went into setup and loop was a challenge. However, with the help of the TA (Robby) and the internet we were able figure it out.
+The major challenge from this lab came from choosing what code statement to use and when. However, with experience from Lab 6 and Lab 5, the desired results were not too difficult to produce.
+ 
+The previous labs lent the ability to code the Arduino so that the motors on the car would turn the wheels and turn the car different directions with speed alterations, and to code the line followers so that they would recognize the difference between the black tape and white tile with voltage changes detected by the line follower sensors.
+ 
+From there, trial and error with correction of turning radius due to wheel speed, and voltage range for the line followers to respond with that turning correction in order to follow the black tape is what took up the majority of the lab time.
