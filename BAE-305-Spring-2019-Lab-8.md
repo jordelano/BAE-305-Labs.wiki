@@ -8,6 +8,31 @@
 
 # Assembly Procedures
 
+    void setup() {
+      // put your setup code here, to run once:
+    pinMode (3, OUTPUT);
+    Serial.begin(9600);
+    }
+
+    void loop() {
+      // put your main code here, to run repeatedly:
+    delay (10000);
+
+    for (int i=0; i<=130; i++)
+    {Serial.println(i);
+    analogWrite (3, i+70);
+    delay (3000/13);
+    }
+    delay (10000);
+    for (int i=130; i<=0; i--)
+    {Serial.println(i);
+    analogWrite (3, i+70);
+    delay (3000/13);
+    }
+    analogWrite (3, 0);
+    }
+
+
 # Results
 
 # Discussion
