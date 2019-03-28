@@ -3,10 +3,15 @@
 # By: Jordan Luciano and Abby Olaleye
 
 # Summary
+The purpose of this lab is to learn about the use of transistors as switches and current control devices. 
 
 # Materials
 
 # Assembly Procedures
+
+#### Circuit 1 - Normal Switch LED 
+Switching an LED directly connected to a switch
+
 
     void setup() {
       // put your setup code here, to run once:
