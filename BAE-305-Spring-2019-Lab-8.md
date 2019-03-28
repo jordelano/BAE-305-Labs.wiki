@@ -14,6 +14,8 @@ Switching an LED directly connected to a switch
 
 ![Circuit 1](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%201.JPG)
 
+
+
     void setup() {
       // put your setup code here, to run once:
     pinMode (3, OUTPUT);
