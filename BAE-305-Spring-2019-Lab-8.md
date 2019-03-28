@@ -81,4 +81,5 @@ Controlling motor current and speed through a transistor
 # Results
 
 # Discussion
-
+##### Circuit 2
+How  does  the  current through the button compare between circuits 1 and 2?
