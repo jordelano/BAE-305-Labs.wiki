@@ -6,6 +6,17 @@
 The purpose of this lab is to learn about the use of transistors as switches and current control devices. 
 
 # Materials
+* DC Power supply
+* SparkFun Redboard
+* Breadboard
+* Transistor
+* 1K Potentiometer
+* Resistors (2.2, 270, 1K)
+* Diodes
+* LED 
+* Button (Switch) 
+* Motor (Fan)
+* Wires
 
 # Assembly Procedures
 
