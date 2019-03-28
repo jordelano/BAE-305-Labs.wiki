@@ -52,6 +52,13 @@ Controlling motor current and speed through a transistor
 
 ![Circuit 5](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%205.JPG)
     
+#### Control Fan Speed
+Write an arduino program to control the fan speed using circuit 5 and replacing the potentiometer with the arduino to the following states
+* Off: 10 seconds
+* Ramp Up: 30 seconds
+* Full Speed: 10 seconds
+* Ramp Down: 30 seconds
+* Repeat
 
     void setup() {
       // put your setup code here, to run once:
@@ -82,6 +89,14 @@ Controlling motor current and speed through a transistor
 
 # Discussion
 ##### Circuit 2
-** How  does  the  current through the button compare between circuits 1 and 2?
+**How  does  the  current through the button compare between circuits 1 and 2?**
 
-What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?
+
+
+**What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?**
+
+##### Circuit 4
+**What  is  the  voltage  drop  (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?**
+
+
+**How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
