@@ -19,6 +19,10 @@ The purpose of this lab is to learn about the use of transistors as switches and
 * Wires
 
 # Test Equipment 
+* Digital Multimeter 
+* Arduino 
+* Laptop and USB cord to upload code to RedBoard
+
 # Assembly Procedures
 
 #### Circuit 1 - Normal Switch-LED 
