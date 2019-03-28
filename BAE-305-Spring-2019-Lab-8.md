@@ -9,16 +9,28 @@ The purpose of this lab is to learn about the use of transistors as switches and
 
 # Assembly Procedures
 
-#### Circuit 1 - Normal Switch LED 
+#### Circuit 1 - Normal Switch-LED 
 Switching an LED directly connected to a switch
 
 ![Circuit 1](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%201.JPG)
 
+#### Circuit 2 - Transistor Switch-LED
+Switching an LED connected through a transistor
+
 ![Circuit 2](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%202.JPG)
+
+#### Circuit 3 - Current through Transisitor-LED
+Controlling LED current through a transistor
 
 ![Circuit 3](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%203.JPG)
 
+#### Circuit 4 - Transistor Switch-Motor
+Turning motor on and off through a resistor
+
 ![Circuit 4](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%204.JPG)
+
+#### Circuit 5 - Current Control Transistor-LED
+Controlling motor current and speed through a transistor
 
 ![Circuit 5](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%205.JPG)
     
