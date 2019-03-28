@@ -18,6 +18,7 @@ The purpose of this lab is to learn about the use of transistors as switches and
 * Motor (Fan)
 * Wires
 
+# Test Equipment 
 # Assembly Procedures
 
 #### Circuit 1 - Normal Switch-LED 
@@ -75,5 +76,3 @@ Controlling motor current and speed through a transistor
 
 # Discussion
 
-# References
-Skye. “SparkFun RedBot Sensor - Line Follower.” SEN-11769 - SparkFun Electronics, 8 Aug. 2013, n www.sparkfun.com/products/11769.
