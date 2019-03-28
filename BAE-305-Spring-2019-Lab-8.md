@@ -25,6 +25,8 @@ The purpose of this lab is to learn about the use of transistors as switches and
 
 # Assembly Procedures
 
+Build the circuits following the schematics below measure the voltages at each test point. Afterwards, using the acquired voltage values calculate the currents through the various components using Ohm's Law. Keeping in mind to measure all the voltage points with respect to ground. 
+
 #### Circuit 1 - Normal Switch-LED 
 Switching an LED directly connected to a switch
 
