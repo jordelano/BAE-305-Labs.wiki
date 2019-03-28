@@ -12,6 +12,7 @@ The purpose of this lab is to learn about the use of transistors as switches and
 #### Circuit 1 - Normal Switch LED 
 Switching an LED directly connected to a switch
 
+![Circuit 1](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%201.JPG)
 
     void setup() {
       // put your setup code here, to run once:
