@@ -52,7 +52,14 @@ Controlling motor current and speed through a transistor
 
 ![Circuit 5](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/bae%20305%20lab%208%20circuit%205.JPG)
     
-
+#### Control Fan Speed
+Write an arduino program to control the fan speed using circuit 5 and replacing the potentiometer with the arduino to the following states
+* Off: 10 seconds
+* Ramp Up: 30 seconds
+* Full Speed: 10 seconds
+* Ramp Down: 30 seconds
+* Repeat
+.
 
 
     void setup() {
