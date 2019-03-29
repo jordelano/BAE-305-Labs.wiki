@@ -54,10 +54,10 @@ Controlling motor current and speed through a transistor
     
 #### Control Fan Speed
 Write an arduino program to control the fan speed using circuit 5 and replacing the potentiometer with the arduino to the following states
-Off: 10 seconds
-Ramp Up: 30 seconds
-Full Speed: 10 seconds
-Ramp Down: 30 seconds
+Off: 10 seconds.
+Ramp Up: 30 seconds.
+Full Speed: 10 seconds.
+Ramp Down: 30 seconds.
 Repeat.
 
 
