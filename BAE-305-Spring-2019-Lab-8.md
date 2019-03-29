@@ -58,8 +58,7 @@ Write an arduino program to control the fan speed using circuit 5 and replacing 
 * Ramp Up: 30 seconds
 * Full Speed: 10 seconds
 * Ramp Down: 30 seconds
-* Repeat
-.
+* Repeat.
 
 
     void setup() {
