@@ -225,4 +225,4 @@ The current through the motor varies between 0.574 mA and 0.244 mA from circuit 
 
 **How does the gain and saturation voltage vary between the circuit configurations?**
 
-The gain between circuit 3 and circuit 5 vary by a large factor. For example, the gain for the dim LED configuration in circuit 5 was 1 while the gain for the dim LED configuration in circuit 3 was 85. The saturation voltage is largest in circuit 3 (LED and transistor) with 3.13 V, and there is significantly larger when compared to the circuit 4 (motor) of 0.084 V.
+The gain between circuit 3 and circuit 5 vary by a large factor. For example, the gain for the dim LED configuration in circuit 5 was 1 while the gain for the dim LED configuration in circuit 3 was 85. The saturation voltage (VCE) is largest in circuit 3 (LED and transistor) with 3.13 V, and there is significantly larger when compared to the circuit 4 (motor) of 0.084 V.
