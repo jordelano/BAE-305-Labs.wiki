@@ -206,10 +206,12 @@ Repeat.
 
 # Discussion
 **How  does  the  current through the button compare between circuits 1 and 2?**
+
 The current through the button between circuits 1 and 2 is almost the same. There is a slight decrease in current going from the configuration of circuit 1 (11.2 A) to the configuration of circuit 2 (10.99 A).
 
 **What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?**
 
+The voltage drop across the transistor (VCE) when the LED is switched on is 2.027 V. This is greater than the maximum voltage drop and much greater than a fraction of a volt. This could be due to a measurement error or calibration error, but either way, the voltage recorded demonstrates that the transistor is operating in the saturation region when the LED is on.
 
 **What  is  the  voltage  drop  (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?**
 
