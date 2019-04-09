@@ -155,7 +155,7 @@ Repeat.
 |--------------|---------------------------|------------------------------|-----------|--------|-------|-------|
 | LED1 (IC)    | 0.51m                     | 0.0113                       | 0.707m    | 1.3m   | 3.72m | 7.56m |                      
 | R2 (IB)      | 6µ                        | 0.00436                      | 12µ       | 17µ    | 4.1µ  | 75µ   |
-|              |                           |                              | 
+|              |                           |                              |           |        |       |       |
 | Gain (IC/IB) | 85                        | 2.58                         | 58.95     | 76.9   | 90.79 | 100.8 |
 
 #### Circuit 4
@@ -219,6 +219,8 @@ In comparison to circuit 2 where there is no motor present, the main pull of cur
 
 **How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
 
+The current through the motor varies between 0.574 mA and 0.244 mA from circuit 4 to circuit 5. In comparison, the current through the LED in circuit 3 when the brightness varies from bright to dim respectively was 11.3 mA to 0.51 mA. The current on the dim side of the LED configuration has a current that is almost identical to the higher end of the current through the motor. If the LED was set to a brighter function, it would be able to power the motor on its own without the need of the transistor switch.
 
 **How does the gain and saturation voltage vary between the circuit configurations?**
 
+The gain between circuit 3 and circuit 5 vary by a large factor. For example, the gain for the dim LED configuration in circuit 5 was 1 while the gain for the dim LED configuration in circuit 3 was 85. The saturation voltage
