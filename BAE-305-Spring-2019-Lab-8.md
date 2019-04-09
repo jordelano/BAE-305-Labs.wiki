@@ -205,6 +205,8 @@ Repeat.
 | Gain (IC/IB) | 1                         | 0.485                        | 0.879     | 1.088  | 0.8097 | 0.776  |
 
 # Discussion
+The major problem encountered during this lab occurred with the RedBoard. For an unknown reason, the code did not upload onto the board. This made it impossible to  identify whether the written code would yield the projected results. However, with confirmation from the TA the code had no recognizable defects and should have worked as expected.
+
 **How  does  the  current through the button compare between circuits 1 and 2?**
 
 The current through the button between circuits 1 and 2 is almost the same. There is a slight decrease in current going from the configuration of circuit 1 (11.2 A) to the configuration of circuit 2 (10.99 A).
