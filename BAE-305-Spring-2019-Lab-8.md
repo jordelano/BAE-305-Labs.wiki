@@ -211,10 +211,11 @@ The current through the button between circuits 1 and 2 is almost the same. Ther
 
 **What  is  the  voltage  drop (VCE) across the transistor (Q1) when the LED is on? In this state, the  transistor  should  be  operating  in  the  saturation  region.  The datasheet  mentions  a  maximum  voltage  drop  (VCE)  of  1.2V.  We would actually like a much smaller value, such as the fraction of a volt that you measure across the switch, S1, when it is pressed. How  does  your  measured  VCE    compare  to  the  ideal  or  the maximum listed in the datasheet?**
 
-The voltage drop across the transistor (VCE) when the LED is switched on is 2.027 V. This is greater than the maximum voltage drop and much greater than a fraction of a volt. This could be due to a measurement error or calibration error, but either way, the voltage recorded demonstrates that the transistor is operating in the saturation region when the LED is on.
+The voltage drop across the transistor (VCE) when the LED is switched on is 2.027 V. This is greater than the maximum voltage drop and much greater than a fraction of a volt. This could be due to a measurement error or calibration error, but either way, the voltage recorded demonstrates that the transistor is operating in the saturation region when the LED is on. This surge of voltage across the transistor could have to do with the transistor's amplification of current abilities.
 
 **What  is  the  voltage  drop  (VCE) across the transistor (Q1) when the motor is on? How does this compare with the circuit that switched the LED?**
 
+In comparison to circuit 2 where there is no motor present, the main pull of current is the LED, and the voltage drop across the transistor was high, circuit 4 incorporates a motor and the voltage drop across its transistor is a fraction of a volt as desired (0.084 V). 
 
 **How much current is going through the  motor?  How  does  this  compare  to  the  current  that  the  LED  circuit used?  If  the  switch  was  only  just  barely  able  to  meet  the  current requirements of the LED, could it support the motor directly or would the transistor switch be required?**
 
