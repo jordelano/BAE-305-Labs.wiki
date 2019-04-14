@@ -7,12 +7,9 @@ The application is designed to ask the user three simple questions and return a 
 # Materials
 * Android device emulator found on the MIT App Inventor software
 
-# Procedure
-focus on programming and needs to display both layout and blocks
-
+# Programming Procedure
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Blocks.JPG)
 
-# Test Procedures
 1. Explore block functions to determine how to treat list picker options separately
     * "when (Color) .AfterPicking do:"
 
@@ -37,10 +34,10 @@ focus on programming and needs to display both layout and blocks
     * then "open another screen screenName "Lion""
     * etc
 
-# Results
+# Testing Procedure and Results
 The app worked as follows:
 
-When a food option was chosen (Tacos, Burgers, or Pancakes) and the submit button was pressed, the app opened a new screen that displayed a spirit animal corresponding with the food chosen (Dolphin, Lion, or Koala).
+When answer options were chosen from the List Picker, they were displayed in text form next to the List Picker as a Label. When a food option was chosen (Tacos, Burgers, or Pancakes) and the submit button was pressed, the app opened a new screen that displayed a spirit animal corresponding with the food chosen (Dolphin, Lion, or Koala). 
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Screen%201.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Lion%20Screen.JPG)
@@ -49,5 +46,5 @@ When a food option was chosen (Tacos, Burgers, or Pancakes) and the submit butto
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Koala%20Screen.JPG)
 
 # Discussion
-Lab reports must include the following:
+
 
