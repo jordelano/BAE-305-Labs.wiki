@@ -13,15 +13,36 @@ focus on programming and needs to display both layout and blocks
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Blocks.JPG)
 
 # Test Procedures
-does it function as expected?
+1. Explore block functions to determine how to treat list picker options separately
+-"when (Color) .AfterPicking do:"
+
+2. Explore controls to allow for multiple options to be treated the same way
+-"if... then... else if..."
+-add more branches by connecting more "then... else if..." pieces to the initial check "if..." statement
+
+3. Explore block functions to discover a method for relating question answer choices to answer text displayed next to question
+-if "compare texts (Color Selection) = "Blue""
+-then "set (Color_displayed) Text to "Blue""
+-else if "compare texts (Color Selection) = "Green""
+-then "set (Color_displayed) Text to "Green""
+-etc
+
+4. Explore block functions to result in action when "Submit" button is clicked
+-"when (Submit) .Click
+
+5. Explore block functions to discover a method for relating question answer choices to screen referenced upon clicking Submit
+-if "compare texts (Food Selection) = "Tacos""
+-then "open another screen screenName "Dolphin""
+-else if "compare texts (Food Selection) = "Burgers""
+-then "open another screen screenName "Lion""
+-etc
+
 # Results
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Screen%201.JPG)
-
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Lion%20Screen.JPG)
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Dolphin%20Screen.JPG)
-
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Koala%20Screen.JPG)
 
 # Discussion
