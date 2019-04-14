@@ -8,7 +8,7 @@ o	How will it be used?
 o	Who will use it?
 
 # Materials
-mention if you worked on the emulator or a real device
+* Android device emulator found on the MIT App Inventor software
 
 # Procedure
 focus on programming and needs to display both layout and blocks
