@@ -7,7 +7,7 @@ The purpose of this lab is to learn a simple method of creating program or “ap
 The application is designed to ask the user three simple questions and return a spirit animal that aligns with the user's results. The idea was to have numerous questions and tie each combination of answers to a different result, but this programming would be full of branching and difficult to execute with beginner coding skills. Therefore, the app focuses on only one answer from the questionnaire, returning one of three spirit animal options (lion, dolphin, or koala) with respect to the food option chosen (burgers, tacos, or pancakes). This survey is designed to be fun and for relatively any age to participate.
 
 # Materials
-* Android device emulator found on the MIT App Inventor software
+Android device emulator found on the MIT App Inventor software
 
 # Programming Procedure
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Blocks.JPG)
