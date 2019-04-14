@@ -1,3 +1,5 @@
+# Lab 10 Android
+## By: Jordan Luciano and Abby Olalaye
 # Purpose
 The purpose of this lab is to learn a simple method of creating program or “apps” for Android devices by creating a new app and testing its function. The Android system encourages participation with its platform from all ages and abilities. This lab allowed for exploration in the Android system and experience troubleshooting with a new programming software.
 
