@@ -38,6 +38,9 @@ focus on programming and needs to display both layout and blocks
     * etc
 
 # Results
+The app worked as follows:
+
+When a food option was chosen (Tacos, Burgers, or Pancakes) and the submit button was pressed, the app opened a new screen that displayed a spirit animal corresponding with the food chosen (Dolphin, Lion, or Koala).
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Screen%201.JPG)
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Lion%20Screen.JPG)
