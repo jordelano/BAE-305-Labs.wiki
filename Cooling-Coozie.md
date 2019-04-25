@@ -64,6 +64,8 @@ What we did first, second, third, etc…. Should all be on Trello. See Backlogs 
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/LCD%20circuit.JPG)
 
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/LCD%20Schematic.JPG)
+
 # Code:
 Code from Chris’s Computer
 
