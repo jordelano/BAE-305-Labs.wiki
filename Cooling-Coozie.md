@@ -58,6 +58,8 @@ What we did first, second, third, etc…. Should all be on Trello. See Backlogs 
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit.JPG)
 
+![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/internal%20organs.JPG)
+
 *the final circuit included a relay and a different transistor than pictured
 
 ## Circuit used for the LCD Display
