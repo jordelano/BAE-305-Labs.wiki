@@ -162,7 +162,7 @@ Code from Chris’s Computer
 Describe the original idea. We had to make it bigger. Originally we tested just the coozie and heat sinks. The original design was with a battery but was impractical. Would've been a huge battery. We had to figure out how to turn it off and on based on temperature. Explain setbacks
 
 # Test Results: 
-Describe what we ended up with and what we did on Wednesday. We got it to cool a can in under 40 minutes and turn itself on and off. We got it to plug into a car instead of a battery
+During the results stage of monitoring the product, it performed great. The cooling coozie was able to successfully cool the can down to a desirable temperature in under 40 minutes, and then maintain that temperature by turning the system on and off when it reached the selected temperature ranges. Also, two power supply options were added to this product, either a wall outlet or a car outlet, bot options successfully cooled the can in the same time frame as was expected. This incorporation allows the product to be portable.
 
 # Video: 
 https://youtu.be/xO2Tj5rqaes
