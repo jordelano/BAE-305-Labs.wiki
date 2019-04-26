@@ -159,7 +159,7 @@ Code from Chris’s Computer
 * Pre-Programed Voltage and Current Screen
 
 # Test Procedure: 
-Describe the original idea. We had to make it bigger. Originally we tested just the coozie and heat sinks. The original design was with a battery but was impractical. Would've been a huge battery. We had to figure out how to turn it off and on based on temperature. Explain setbacks
+Initially, the goal was to have a small handheld coozie that was battery powered to cool cans on the go. Originally we tested just the coozie and heat sinks. The original design with a battery but was impractical, we would've needed to have a huge battery, which would take up too much space and be too expensive. Once we decided to make it dependent on external power sources, we added another component of being able to read the temperature and be able to shut the system on and off to maintain a cool beverage, yet not freeze it. This proved to be one of the more difficult tasks, it took input from Dr.Dvorak, browsing the internet for code of similar products, as well as consulting other groups in the class to incorporate other circuit components that would allow this to happen. 
 
 # Test Results: 
 During the results stage of monitoring the product, it performed great. The cooling coozie was able to successfully cool the can down to a desirable temperature in under 40 minutes, and then maintain that temperature by turning the system on and off when it reached the selected temperature ranges. Also, two power supply options were added to this product, either a wall outlet or a car outlet, bot options successfully cooled the can in the same time frame as was expected. This incorporation allows the product to be portable.
