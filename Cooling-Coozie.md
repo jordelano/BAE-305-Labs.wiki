@@ -92,7 +92,7 @@ What we did first, second, third, etc…. Should all be on Trello. See Backlogs 
     {
       value=analogRead(A0); //read from A0
       Serial.print(value);
-      temp= value*.48828125-55; //conversion to temp Celsius   ADD HERE IF TEMP GETS TOO LOW TOO FAST (IN OTHER READINGS AS WELL)
+      temp= value*.48828125-55; //conversion to temp Celsius ADD HERE IF TEMP GETS TOO LOW TOO FAST (IN OTHER READINGS AS WELL)
       tempF=temp*9/5+32; //conversion to temp Fahrenheit
 
     if (tempF > 34) {
