@@ -1,16 +1,3 @@
-**From Chris:**
-
-http://www.ti.com/lit/ds/symlink/lm35.pdf 
-
-https://www.allaboutcircuits.com/projects/monitor-temperature-with-an-arduino/
-Note the above site had mistakes in the first line of code and also in the circuit when connecting to the LCD.  The site below was used to fix the mistakes found in the site above.
-https://www.arduino.cc/en/Tutorial/HelloWorld 
-I did not use the same order on some pins and I just merged how the two were built.
-
-That's basically all I used.  For the circuit diagram just make sure it makes sense.  Feel free to ask me if you need clarification like on the two switches
-
-OUTLINE:
-
 # Summary and Parameters: 
 The goal of this project was to design a machine that could detect the temperature of a can of soda and cool it to at least 40 degrees Fahrenheit in 40 minutes from the initial detection time. Some desired features of this “Cooling Coozie” were the ability to plug it into not only a standard outlet, but also a car cigarette lighter, to be able to read and display the power pulled from the wall/car, monitor temperature and adjust cooling accordingly, and portability. Ideally, the Cooling Coozie would be battery powered to increase convenience and portability, but upon calculating the power needs for operation, the battery size and cost would have been extremely inefficient. Thus, the final design incorporates two plugs; one plug designed for an outlet and one plug designed for a carport, controlled by switches on the front of the apparatus. Another thing to note is the final displays for the power drawn, voltage, current, and temperature in Fahrenheit and Celcius were purchased and integrated into the existing circuit when initially, the hope was to be able to physically build two displays programmed to do these things. These extra tasks were attempted, but upon receiving permission from the instructor, it was determined that the meters purchased were sufficient for measurement and display of the variables of interest.
 
@@ -138,6 +125,18 @@ During the results stage of monitoring the product, it performed great. The cool
 https://youtu.be/xO2Tj5rqaes
 
 # Discussion: 
-During the presentation of the final product, the Cooling Coozie was able to detect the temperature of a can of seltzer water, cool it down to 32 degrees Fahrenheit, shut off the machine until the seltzer can reached 37 degrees Fahrenheit, and then turned on the machine again to cool the can back to 32 degrees. The Cooling Coozie also responded well to the simulation of a car outlet and performed the same way as when plugged into a standard outlet. While this product is very inefficient, it is functional and a feat of the engineering principles learned over the last three years. To further develop this product, it would be ideal to reduce its size, power it wirelessly
+During the presentation of the final product, the Cooling Coozie was able to detect the temperature of a can of seltzer water, cool it down to 32 degrees Fahrenheit, shut off the machine until the seltzer can reached 37 degrees Fahrenheit, and then turned on the machine again to cool the can back to 32 degrees. The Cooling Coozie also responded well to the simulation of a car outlet and performed the same way as when plugged into a standard outlet. While this product is very inefficient, it is functional and a feat of the engineering principles learned over the last three years. To further develop this product, it would be ideal to reduce its size, power it wirelessly, and be flexible to can/bottle/cup size.
 
 # Sources:
+http://www.ti.com/lit/ds/symlink/lm35.pdf 
+
+https://www.allaboutcircuits.com/projects/monitor-temperature-with-an-arduino/
+
+*the above site had mistakes in the first line of code and also in the circuit when connecting to the LCD  
+
+*the site below was used to fix the mistakes found in the site above
+
+https://www.arduino.cc/en/Tutorial/HelloWorld 
+
+*the pin order on some of the pins was not the same in the final product as in the guidelines
+*the two designs above were merged to create the final displays
