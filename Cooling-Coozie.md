@@ -149,4 +149,5 @@ https://www.allaboutcircuits.com/projects/monitor-temperature-with-an-arduino/
 https://www.arduino.cc/en/Tutorial/HelloWorld 
 
 *the pin order on some of the pins was not the same in the final product as in the guidelines
+
 *the two designs above were merged to create the final displays
