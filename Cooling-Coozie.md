@@ -138,6 +138,6 @@ During the results stage of monitoring the product, it performed great. The cool
 https://youtu.be/xO2Tj5rqaes
 
 # Discussion: 
-Conclusion of the product. Site the websites I forwarded to you from Chris. If you have any more questions. Let me know.
+During the presentation of the final product, the Cooling Coozie was able to detect the temperature of a can of seltzer water, cool it down to 32 degrees Fahrenheit, shut off the machine until the seltzer can reached 37 degrees Fahrenheit, and then turned on the machine again to cool the can back to 32 degrees. The Cooling Coozie also responded well to the simulation of a car outlet and performed the same way as when plugged into a standard outlet. While this product is very inefficient, it is functional and a feat of the engineering principles learned over the last three years. To further develop this product, it would be ideal to reduce its size, power it wirelessly
 
 # Sources:
