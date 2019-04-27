@@ -1,8 +1,10 @@
 ## By Chris Sanders, Brad Ballard, Katelyn Rice, and Jordan Luciano
 # Summary and Parameters: 
+
 The goal of this project was to design a machine that could detect the temperature of a can of soda and cool it to at least 40 degrees Fahrenheit in 40 minutes from the initial detection time. Some desired features of this “Cooling Coozie” were the ability to plug it into not only a standard outlet, but also a car cigarette lighter, to be able to read and display the power pulled from the wall/car, monitor temperature and adjust cooling accordingly, and portability. Ideally, the Cooling Coozie would be battery powered to increase convenience and portability, but upon calculating the power needs for operation, it was discovered that the battery size and cost would have been extremely inefficient. Thus, the final design incorporates two plugs; one plug designed for an outlet and one plug designed for a carport, controlled by switches on the front of the apparatus. Another thing to note is that the final displays for the power drawn, voltage, current, and temperature in Fahrenheit and Celcius were purchased and integrated into the existing circuit when initially, the hope was to be able to physically build two displays programmed to do these things. These extra tasks were attempted, but upon receiving permission from the instructor, it was determined that the meters purchased were sufficient for measurement and display of the variables of interest.
 
 # Materials: 
+
 * 1x Cooling fin apparatus with heat sinks
 * 1x Metal coozie
 * 1x Relay
@@ -19,7 +21,7 @@ The goal of this project was to design a machine that could detect the temperatu
 * 1x Can
 
 # Assembly Procedure: 
-What we did first, second, third, etc…. Should all be on Trello. See Backlogs and completed stuff.
+
 1. Sketch project to determine the external design and brainstorm internal needs for the successful operation of the Cooling Coozie
 2. Develop a parts list and design parts that cannot be purchased
 3. Calculate the necessary battery capacity in milliamp hours (accounting for efficiency of thermoelectric coolers and the heat needed to dissipate)
@@ -40,6 +42,7 @@ What we did first, second, third, etc…. Should all be on Trello. See Backlogs 
 18. Test circuit and functionality
 
 # Wiring Schematic:
+
 ## Hand-Drawn Circuit for Cooling Coozie
 
 ![](https://raw.githubusercontent.com/jordelano/BAE-305-Labs/master/Circuit.JPG)
@@ -111,24 +114,30 @@ What we did first, second, third, etc…. Should all be on Trello. See Backlogs 
             }   
 
 # Test Equipment:
+
 * Multimeter
 * Computer
 * Arduino Program
 * Pre-Programed Voltage and Current Screen
 
-# Test Procedure: 
+# Test Procedure:
+ 
 Initially, the goal was to have a small handheld coozie that was battery powered to cool cans on the go. Originally we tested just the coozie and heat sinks. The original design with a battery was unfortunately impractical according to calculations. The power necessary to operate the coozie would have required a huge battery, which would take up too much space and be too expensive. Once it was decided to make the coozie dependent on external power sources, we added another component to replace this initial feature. The goal was to enable the coozie to read the temperature and be able to shut the system on and off to maintain a cool beverage, yet not freeze it. This proved to be one of the more difficult tasks, it took input from Dr. Dvorak, browsing the internet for a code for similar products, as well as consulting other groups in the class to incorporate other circuit components that would allow this to happen. 
 
 # Test Results: 
+
 During the results stage of monitoring the product, it performed great. The cooling coozie was able to successfully cool the can down to a desirable temperature in under 40 minutes, and then maintain that temperature by turning the system on and off when it reached the selected temperature ranges. Also, two power supply options were added to this product, either a wall outlet or a car outlet, bot options successfully cooled the can in the same time frame as was expected. This incorporation allows the product to be portable.
 
 # Video: 
+
 https://youtu.be/xO2Tj5rqaes
 
-# Discussion: 
+# Discussion:
+ 
 During the presentation of the final product, the Cooling Coozie was able to detect the temperature of a can of seltzer water, cool it down to 32 degrees Fahrenheit in under 40 minutes, shut off the machine until the seltzer can reached 37 degrees Fahrenheit, and then turned on the machine again to cool the can back to 32 degrees. The Cooling Coozie also responded well to the simulation of a car outlet and performed the same way as when plugged into a standard outlet. While this product is very inefficient, it is functional and a feat of the engineering principles learned over the last three years. To further develop this product, it would be ideal to reduce its size, power it wirelessly, and be flexible to can/bottle/cup size.
 
 # Sources:
+
 http://www.ti.com/lit/ds/symlink/lm35.pdf 
 
 https://www.allaboutcircuits.com/projects/monitor-temperature-with-an-arduino/
