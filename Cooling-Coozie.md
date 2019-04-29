@@ -12,7 +12,7 @@ The goal of this project was to design a machine that could detect the temperatu
 * 1x 12-volt wall outlet plug
 * 1x Car jack outlet plug
 * 3x switches
-* 1x Programmable LED screen
+* 1x Programmable LCD screen
 * 1x Wooden box (assembly required)
 * 1x Temperature Sensor
 * Various Wires
